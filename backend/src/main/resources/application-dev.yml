@@ -1,0 +1,21 @@
+# Local development only — replace secrets for shared environments.
+spring:
+  datasource:
+    # Default port matches docker-compose (Postgres published on host 55432).
+    url: ${DB_URL:jdbc:postgresql://localhost:55432/appointments}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:admin}
+    hikari:
+      maximum-pool-size: 10
+  jpa:
+    show-sql: false
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/appointments}
+
+app:
+  jwt:
+    # Dev default; must be >= 32 characters. Override with JWT_SECRET in any real deployment.
+    secret: ${JWT_SECRET:dev-jwt-secret-change-me-32chars-minimum!!}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:4200}
