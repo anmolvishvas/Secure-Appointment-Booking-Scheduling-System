@@ -1,7 +1,5 @@
 # Secure Appointment Booking & Scheduling System
 
-**Project root (this repo):** `c:\Users\anmol\Desktop\New folder`
-
 Full-stack reference implementation: **Spring Boot 2.7** (Java 8–compatible), **PostgreSQL**, **MongoDB** (profile images), **Angular 17** (standalone + Material).
 
 ## Quick start
